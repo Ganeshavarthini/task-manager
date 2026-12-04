@@ -1,16 +1,17 @@
-# React + Vite
+# React Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive task management web application built with React and JavaScript (ES6+) featuring priority tagging, status filtering, and browser persistence.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [task-manager-theta-nine-73.vercel.app](https://vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Task CRUD Operations:** Create, complete, and delete tasks dynamically.
+- **Priority Tagging:** Categorize tasks by High, Medium, or Low priority with color-coded badges.
+- **Status Filtering:** Filter tasks instantly across *All*, *Pending*, and *Completed* views.
+- **Persistent Storage:** Automatically saves and restores tasks across browser sessions using `localStorage`.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+- React (Hooks: `useState`, `useEffect`)
+- JavaScript (ES6+)
+- CSS3
+- Vite & Vercel
